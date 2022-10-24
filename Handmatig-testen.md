@@ -1,0 +1,5 @@
+Ik ben begonnen met de proberen door de website te navigeren met mijn toetsenbord. Dat ging best goed, het tabben gaat op een logische volgorde en er zit een duidelijke focus op het element waar ik op tab. Er zit echter geen focus op elementen die niet klikbaar zijn, ook dat is een pluspunt.
+
+Daarna ben ik gaan testen met een screenreader. Ik heb er weer doorheen getabd vond dat ook dat best prima ging. Daarna heb ik het nog een keer geprobeerd met mijn ogen dicht en ben erachter gekomen dat het eigenlijk super onhandig was. Elke keer dat naar een nieuwe pagina ging begon de screenreader weer vanaf het begin bij het menu, het duurde daardoor ook erg lang voordat ik op de juiste pagina kwam. Toen ik zelf mijn gegevens aan het typen was werd er ook niet voorgelezen wat ik precies typte. Kortom was ik vaak in de war van waar ik was op de website en hoe ik ergens kwam.
+
+Daarna heb ik gemerkt dat ik als ik begin met tabben er meteen een landmark komt om te springen naar belangrijke onderwerpen. Dat maakt het navigeren wel wat makkelijker.
